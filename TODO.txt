@@ -1,0 +1,2 @@
+- When no cards are left it buys new ones
+- Auto rejoin lvl
